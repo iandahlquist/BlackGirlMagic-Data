@@ -1,0 +1,5 @@
+.env
+.env.example
+vendor/
+output/
+__pycache__/
