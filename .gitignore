@@ -2,4 +2,7 @@
 .env.example
 vendor/
 output/
+!output/
+output/*
+!output/hashtag_BlackGirlMagic_20261130_050538_UTC.json
 __pycache__/
